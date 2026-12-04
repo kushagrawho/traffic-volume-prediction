@@ -269,12 +269,9 @@ Deployment setup:
 
 ---
 
-## 🐍 Contribution Graph
+## 🐍 GitHub Contribution Graph
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/kushagrawho/kushagrawho/output/github-contribution-grid-snake-dark.svg)
-
-> To enable the contribution snake, configure the GitHub Actions workflow that generates the SVG and publishes it to an `output` branch. Instructions: https://github.com/Platane/snk
-
+![GitHub Contribution Snake](https://raw.githubusercontent.com/kushagrawho/traffic-volume-prediction/output/github-contribution-grid-snake-dark.svg)
 ---
 
 ## 🚀 Future Improvements
