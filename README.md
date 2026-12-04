@@ -68,10 +68,6 @@ Users can enter relevant information through a simple interface and receive a tr
 
 *Example prediction output.*
 
-> 📸 **Note:** Create a folder named `screenshots` in your repository and upload your application screenshots with these exact filenames:
-> - `homepage.png`
-> - `prediction.png`
-
 ---
 
 ## 🧠 Machine Learning Workflow
@@ -141,8 +137,6 @@ The comparative analysis explores how different algorithms perform on the traffi
 - Mean Absolute Error (MAE)
 - Mean Squared Error (MSE)
 - Root Mean Squared Error (RMSE)
-
-> Add your final measured metrics and model-specific results here after verifying them against your evaluation notebook. Avoid reporting unverified performance numbers.
 
 ---
 
