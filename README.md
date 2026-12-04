@@ -263,14 +263,9 @@ Deployment setup:
 [![Open Live Application](https://img.shields.io/badge/OPEN_LIVE_APPLICATION-00C853?style=for-the-badge&logo=render&logoColor=white)](https://traffic-volume-prediction-f0qz.onrender.com/)
 
 ---
+## 📈 GitHub Profile Statistics
 
-## 📈 GitHub Repository Statistics
-
-![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=kushagrawho&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kushagrawho&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Contribution Streak](https://streak-stats.demolab.com?user=kushagrawho&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=kushagrawho&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -327,7 +322,7 @@ If you find this project useful, consider giving it a ⭐!
 
 ## 👨‍💻 Author
 
-**Kush Agrawal**
+**Kushagra Singh**
 
 Machine Learning | Python | Data Science | Web Development
 
