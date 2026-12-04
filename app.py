@@ -17,19 +17,19 @@ def loadpage():
 
 
 def addnewcolumn(data):
-  
-  data['date'] = pd.to_datetime(data['date'], format = '%Y-%m-%d')
-  data['time'] = pd.to_datetime(data['time'], format='%H:%M')
-  #data['year'] = data['date'].dt.year
-  data['hour'] = data['time'].dt.hour
-  data['month'] = data['date'].dt.month
-  data['day'] = data['date'].dt.day
-  #data['weekend'] = np.where(data['date'].dt.day_name().isin(['Saturday','Sunday']),1,0)
-  
-  data['weekday'] = data['date'].dt.day_name
-  
+    data['date'] = pd.to_datetime(data['date'], format='%Y-%m-%d')
+    data['time'] = pd.to_datetime(data['time'], format='%H:%M')
 
-   return data.drop(columns=['date', 'time'])
+    #data['year'] = data['date'].dt.year
+    data['hour'] = data['time'].dt.hour
+    data['month'] = data['date'].dt.month
+    data['day'] = data['date'].dt.day
+
+    #data['weekend'] = np.where(data['date'].dt.day_name().isin(['Saturday','Sunday']),1,0)
+
+    data['weekday'] = data['date'].dt.day_name()
+
+    return data.drop(columns=['date', 'time'])
 
 @app.route('/y_predict', methods = ["POST"])
 def prediction():
