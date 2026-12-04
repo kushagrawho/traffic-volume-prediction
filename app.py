@@ -29,7 +29,7 @@ def addnewcolumn(data):
   data['weekday'] = data['date'].dt.day_name
   
 
-  return data.drop(columns = ['date','time'], axis = 1)
+ return data.drop(columns=['date', 'time'])
 
 @app.route('/y_predict', methods = ["POST"])
 def prediction():
