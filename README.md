@@ -39,6 +39,12 @@ The project brings together data preprocessing, feature engineering, machine lea
 Users can enter relevant information through a simple interface and receive a traffic volume prediction.
 
 ---
+## Architecture
+
+The diagram below illustrates how data and requests flow through the project components:
+
+![Project Architecture Diagram](./screenshots/architecture.png)
+
 
 ## ✨ Key Features
 
